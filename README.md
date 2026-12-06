@@ -257,3 +257,7 @@ Yalnız yürümeyin. İşte zanaatkarların toplandığı meydanlar:
 <p align="center">
   Geliştirenler için, geliştirenler tarafından... ❤️
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
